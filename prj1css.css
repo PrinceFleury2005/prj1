@@ -23,6 +23,7 @@ body {
     font-weight: 600;
     letter-spacing: 1px;
     font-family: Arial,sans-serif;
+    cursor: pointer;
 }
 
 .S2{
@@ -46,7 +47,7 @@ body {
     height: 100px;
     border: 1px solid ghostwhite;
     border-radius: 200%;
-    margin-top: 10px;
+    margin-top: 100px;
 }
 .img p{
     color: white;
@@ -77,6 +78,7 @@ body {
     border-radius: 100px;
     border: 1px solid gray;
     margin-bottom: 20px;
+    margin-left: 15px;
 }
 #card3 button{
     padding: 10px;
@@ -85,6 +87,9 @@ body {
     border: 1px solid darkgreen;
     width: 70%;
     color: white;
+    margin-top: 50px;
+    margin-left: 14px;
+    text-align: center;
 }
 .p2{
     color: darkgray;
@@ -125,5 +130,17 @@ body {
         height: 100%;
     }
     
+}
+.toogle{
+    display: none;
+    background-color: black;
+    height: 100%;
+}
+.toogle li{
+    color: white;
+    letter-spacing: 1px;
+}
+.toogle.active{
+    display: block;
 }
 
